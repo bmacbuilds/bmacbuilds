@@ -6,6 +6,8 @@ My mission is to put powerful AI capabilities into the hands of builders, founde
 
 Build what you want. Create what you imagine. Own what you build.
 
+Claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+
 ## Free AI Skills Library
 
 Turn your AI into a specialist with powerful, purpose-built, open-source skills for Claude, ChatGPT and your own computer.
