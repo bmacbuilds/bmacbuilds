@@ -36,6 +36,7 @@ A new generation of skills designed around business ownership, growth and autono
 | 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Run a small sales team: leads, cold email for your yes, follow-ups, proposals and contracts. |
 | 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Take a startup from idea to a funded round: the model, the pitch deck and investors ranked by fit. |
 | 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Run a small business: cash, bills, invoices, the month-end close, hiring and a Monday brief. |
+| 📣 **[Launcher](https://github.com/bmacbuilds/launcher-skill)** | Prepare a Product Hunt launch, weeks before launch day: the launchers to know, the plan and the page. |
 
 ## Learn With Me
 
