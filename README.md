@@ -1,63 +1,54 @@
-# I build powerful AI tools. Then give them away for free.
+# I build AI tools and share them for free.
 
-I'm Brian MacDonald, entrepreneur, AI builder and founder of [Ownbox](https://ownbox.io).
+I'm Brian MacDonald, founder of [AI BIO](https://aibio.site). I love helping people build things they thought they'd need a whole team to pull off.
 
-My mission is to put powerful AI capabilities into the hands of builders, founders, entrepreneurs and executives everywhere.
+If you're starting a business, building your first app or trying to get your work in front of the right people, I made these tools for you.
 
-Build what you want. Create what you imagine. Own what you build.
+## Why I built AI BIO
 
-Claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+Imagine someone asks ChatGPT a question you'd love to get from a potential client.
 
-## Free AI Skills Library
+> I'm a first-time founder. Who can help me prepare for my first investor meeting?
 
-Turn your AI into a specialist with powerful, purpose-built, open-source skills for Claude, ChatGPT and your own computer.
+You might be exactly the person they need. But what would ChatGPT find about you? A job title and a few links? Or a clear explanation of how you help founders, an example of your work and a way to book a call?
 
-| Skill | What it empowers you to do |
-|---|---|
-| 🧩 **[App Cloning](https://github.com/bmacbuilds/app-cloning-skill)** | Turn ideas, websites and screenshots into your own working applications. |
-| 🎬 **[Reel Editor](https://github.com/bmacbuilds/reel-editor-skill)** | Transform raw footage into professionally edited social media videos. |
-| 📈 **[Trader](https://github.com/bmacbuilds/trader-skill)** | Research markets, backtest trading strategies and evaluate risk. |
-| 📸 **[Instagram](https://github.com/bmacbuilds/instagram-skill)** | Create compelling content, grow your audience and build your personal brand. |
-| ▶️ **[YouTube](https://github.com/bmacbuilds/youtube-skill)** | Discover winning content ideas, create better videos and grow your channel. |
-| 💼 **[LinkedIn](https://github.com/bmacbuilds/linkedin-skill)** | Build professional authority, create influential content and grow your network. |
+I built **AI BIO** so you can put those answers in one place, in your own words, on a page people can share and AI assistants can read and cite.
 
-**Free. Open source. Built for real-world results.**
+**[Claim your name for free](https://aibio.site)** · [See my AI BIO](https://aibio.site/brianmacdonald)
 
-New skills are released as they become ready. Each repository includes its supported platforms and instructions for getting started.
+## Free AI skills
 
-## Skills for Running a Business
+Pick something you want to get done. Each link takes you to the skill, the AI tools it works with and instructions for getting started.
 
-A new generation of skills designed around business ownership, growth and autonomy.
+### Build and run a business
 
-| Skill | What it empowers you to do |
-|---|---|
-| 🛠️ **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent for a real business, tested on its own example and ready to hand over. |
-| 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Test a business before you launch it: a board, simulated buyers, pricing and the real margins. |
-| 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Run a small sales team: leads, cold email for your yes, follow-ups, proposals and contracts. |
-| 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Take a startup from idea to a funded round: the model, the pitch deck and investors ranked by fit. |
-| 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Run a small business: cash, bills, invoices, the month-end close, hiring and a Monday brief. |
-| 📣 **[Launcher](https://github.com/bmacbuilds/launcher-skill)** | Prepare a Product Hunt launch, weeks before launch day: the launchers to know, the plan and the page. |
+| Skill | What you can do |
+| --- | --- |
+| [Founder](https://github.com/bmacbuilds/founder-skill) | Test an idea with simulated buyers, compare competitors and work out your pricing. |
+| [App Cloning](https://github.com/bmacbuilds/app-cloning-skill) | Turn a sketch of an idea, a screenshot or a link into a working app. |
+| [Builder](https://github.com/bmacbuilds/builder-skill) | Build an AI agent in Claude and test it on a real task from your business. |
+| [Launcher](https://github.com/bmacbuilds/launcher-skill) | Plan a Product Hunt launch, find makers to connect with and write your launch page. |
+| [Closer](https://github.com/bmacbuilds/closer-skill) | Find prospects, draft a first email and follow up with a proposal. |
+| [Funder](https://github.com/bmacbuilds/funder-skill) | Build a financial model, prepare your pitch deck and find investors who fit your startup. |
+| [Owner](https://github.com/bmacbuilds/owner-skill) | Review cash, bills and overdue invoices in a Monday morning brief. |
 
-## Learn With Me
+### Share what you know
 
-[Run Your Business From a Beach Chair](https://brian-macdonald.com/beachchair)
+| Skill | What you can do |
+| --- | --- |
+| [LinkedIn](https://github.com/bmacbuilds/linkedin-skill) | Turn a lesson from your work into a post or carousel in your own voice. |
+| [Instagram](https://github.com/bmacbuilds/instagram-skill) | Plan a week of content and draft Reels, captions and Stories. |
+| [YouTube](https://github.com/bmacbuilds/youtube-skill) | Write a script, plan the thumbnail and find moments worth turning into Shorts. |
+| [Reel Editor](https://github.com/bmacbuilds/reel-editor-skill) | Cut pauses and retakes from a talking-head video and add captions. |
 
-My free educational series on building AI teams, intelligent automations and businesses you can operate from anywhere.
+### Research the markets
 
-## Ownbox
+[Trader](https://github.com/bmacbuilds/trader-skill) helps you read company filings and test trading ideas against historical prices in Claude. It supports research and paper trading only.
 
-**The AI business machine you own. Not the one that owns you.**
+## What are you building?
 
-I founded Ownbox to give entrepreneurs ownership of the AI infrastructure that powers their businesses.
+If you try one of these skills, I'd love to hear what you made. If you get stuck, [send me a message on Instagram](https://www.instagram.com/BmacBuilds) and tell me where. That's how I figure out what to build next.
 
-My free skills help you experience what's possible. Ownbox provides the foundation for building your own AI-powered business.
-
-[Explore Ownbox](https://ownbox.io)
-
-## Connect
-
-[Website](https://brian-macdonald.com) · [Instagram](https://www.instagram.com/BmacBuilds) · [Ownbox](https://ownbox.io)
-
----
+[My website](https://brian-macdonald.com) · [Run Your Business From a Beach Chair](https://brian-macdonald.com/beachchair) · [Ownbox](https://ownbox.io)
 
 **Dream it. Run it. Own it.**
