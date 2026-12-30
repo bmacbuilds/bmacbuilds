@@ -1,55 +1,82 @@
-# I build AI tools and share them for free.
+# I build powerful AI tools. Then give them away for free.
 
-I'm Brian MacDonald, founder of [AI BIO](https://aibio.site). I love helping people build things they thought they'd need a whole team to pull off.
+I'm Brian MacDonald, a builder, entrepreneur and founder of [AI BIO](https://aibio.site).
 
-If you're starting a business, building your first app or trying to get your work in front of the right people, I made these tools for you.
+I love building things. I especially love building things that help other people build things.
 
-## Why I built AI BIO
+I believe one person with the right tools can accomplish what used to take an entire team. That's what I'm exploring here.
 
-Imagine someone asks ChatGPT a question you'd love to get from a potential client.
+I build AI skills, agents, applications and automations, and share what I learn along the way.
 
-> I'm a first-time founder. Who can help me prepare for my first investor meeting?
+Use them. Fork them. Improve them. Build something better.
 
-You might be exactly the person they need. But what would ChatGPT find about you? A job title and a few links? Or a clear explanation of how you help founders, an example of your work and a way to book a call?
+## What I'm Working On
 
-I built **AI BIO** so you can put those answers in one place, in your own words, on a page people can share and AI assistants can read and cite.
+Right now, I'm building [AI BIO](https://aibio.site), a platform that helps people and businesses publish their knowledge in a format that both humans and AI agents can understand.
 
-**[Claim your name for free](https://aibio.site)** · [See my AI BIO](https://aibio.site/brianmacdonald)
+I'm particularly interested in AI discovery, conversational publishing, Model Context Protocol (MCP), autonomous agents and the future of how information is shared across the internet.
 
-## Free AI Skills
+I'm also building a growing library of free AI skills that give individuals and small teams capabilities that previously required specialized expertise, expensive software or entire departments.
 
-Pick something you want to get done. Each link takes you to the skill, the AI tools it works with and instructions for getting started.
+## Free AI Skills Library
+
+These are skills I've built to help you turn Claude and ChatGPT into specialists. Each repository includes instructions, supported platforms and examples to get you started.
+
+### ⭐ [AI BIO Skill](https://github.com/bmacbuilds/aibio-skill)
+
+Create and manage your own AI-readable website and knowledge base through natural conversation with your AI.
+
+Once installed, simply type `/aibio` to get started.
+
+[Get the free skill](https://github.com/bmacbuilds/aibio-skill) · [Explore AI BIO](https://aibio.site) · [See mine](https://aibio.site/brianmacdonald)
+
+### Build, Create and Research
+
+| Skill | What it helps you do |
+|---|---|
+| 🧩 **[App Cloning](https://github.com/bmacbuilds/app-cloning-skill)** | Turn ideas, websites and screenshots into your own working applications. |
+| 🎬 **[Reel Editor](https://github.com/bmacbuilds/reel-editor-skill)** | Edit raw footage, remove retakes, add captions and create short-form videos. |
+| 📈 **[Trader](https://github.com/bmacbuilds/trader-skill)** | Research markets, analyze companies, backtest trading strategies and evaluate risk. |
+| 📸 **[Instagram](https://github.com/bmacbuilds/instagram-skill)** | Research content ideas, write Reels, create carousels and plan your content. |
+| ▶️ **[YouTube](https://github.com/bmacbuilds/youtube-skill)** | Research video ideas, write scripts, develop thumbnails and improve your channel. |
+| 💼 **[LinkedIn](https://github.com/bmacbuilds/linkedin-skill)** | Improve your profile, create content in your own voice and build your professional network. |
 
 ### Build and Run a Business
 
-| Skill | What you can do |
+| Skill | What it helps you do |
 |---|---|
-| 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Test an idea with simulated buyers, compare competitors and work out your pricing. |
-| 🧩 **[App Cloning](https://github.com/bmacbuilds/app-cloning-skill)** | Turn a sketch of an idea, a screenshot or a link into a working app. |
-| 🛠️ **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent in Claude and test it on a real task from your business. |
-| 📣 **[Launcher](https://github.com/bmacbuilds/launcher-skill)** | Plan a Product Hunt launch, find makers to connect with and write your launch page. |
-| 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Find prospects, draft a first email and follow up with a proposal. |
-| 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Build a financial model, prepare your pitch deck and find investors who fit your startup. |
-| 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Review cash, bills and overdue invoices in a Monday morning brief. |
+| 🛠️ **[Builder](https://github.com/bmacbuilds/builder-skill)** | Design, build and test AI agents for real business applications. |
+| 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Validate business ideas, simulate customer feedback, research competitors and develop pricing strategies. |
+| 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Find prospects, research leads, draft outreach, manage follow-ups and prepare proposals. |
+| 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Build financial models, create pitch decks, research investors and prepare for fundraising. |
+| 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Manage cash flow, invoices, bookkeeping, hiring and day-to-day business operations. |
+| 📣 **[Launcher](https://github.com/bmacbuilds/launcher-skill)** | Research successful launches, connect with other makers and prepare your Product Hunt launch. |
 
-### Share What You Know
+**All 13 skills are free.**
 
-| Skill | What you can do |
-|---|---|
-| 💼 **[LinkedIn](https://github.com/bmacbuilds/linkedin-skill)** | Turn a lesson from your work into a post or carousel in your own voice. |
-| 📸 **[Instagram](https://github.com/bmacbuilds/instagram-skill)** | Plan a week of content and draft Reels, captions and Stories. |
-| ▶️ **[YouTube](https://github.com/bmacbuilds/youtube-skill)** | Write a script, plan the thumbnail and find moments worth turning into Shorts. |
-| 🎬 **[Reel Editor](https://github.com/bmacbuilds/reel-editor-skill)** | Cut pauses and retakes from a talking-head video and add captions. |
+I'll continue adding new skills and improving existing ones as I build, test and learn.
 
-### Research the Markets
+## Learn With Me
 
-| Skill | What you can do |
-|---|---|
-| 📈 **[Trader](https://github.com/bmacbuilds/trader-skill)** | Research stocks, analyze company filings and backtest trading strategies against historical prices. |
+[Run Your Business From a Beach Chair](https://brian-macdonald.com/beachchair)
 
-## What Are You Building?
+My free educational series on building AI teams, intelligent automations and businesses you can operate from anywhere.
 
-If you try one of these skills, I'd love to hear what you made. If you get stuck, [send me a message on Instagram](https://www.instagram.com/BmacBuilds) and tell me where. That's how I figure out what to build next.
+## Other Projects
+
+🏢 **[Ownbox](https://ownbox.io)** — An AI business operating system built around the idea that entrepreneurs should own the technology, data and infrastructure that power their businesses.
+
+## Let's Build Something
+
+If something I've built helps you, I'd love to see what you create with it.
+
+Found a bug? Open an issue.
+
+Have an improvement? Submit a pull request.
+
+Have an idea for a skill that should exist? Let me know.
+
+I'm always looking for interesting problems to solve.
 
 ## Connect
 
