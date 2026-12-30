@@ -24,30 +24,33 @@ Once installed, simply type `/aibio`.
 
 [View the skill on GitHub](https://github.com/bmacbuilds/aibio-skill) · [Explore AI BIO](https://aibio.site) · [See mine](https://aibio.site/brianmacdonald)
 
-### Build and Run a Business
+### Build, Create and Research
 
 | Skill | What you can do |
-| --- | --- |
-| [Founder](https://github.com/bmacbuilds/founder-skill) | Test an idea with simulated buyers, compare competitors and work out your pricing. |
-| [App Cloning](https://github.com/bmacbuilds/app-cloning-skill) | Turn a sketch of an idea, a screenshot or a link into a working app. |
-| [Builder](https://github.com/bmacbuilds/builder-skill) | Build an AI agent in Claude and test it on a real task from your business. |
-| [Launcher](https://github.com/bmacbuilds/launcher-skill) | Plan a Product Hunt launch, find makers to connect with and write your launch page. |
-| [Closer](https://github.com/bmacbuilds/closer-skill) | Find prospects, draft a first email and follow up with a proposal. |
-| [Funder](https://github.com/bmacbuilds/funder-skill) | Build a financial model, prepare your pitch deck and find investors who fit your startup. |
-| [Owner](https://github.com/bmacbuilds/owner-skill) | Review cash, bills and overdue invoices in a Monday morning brief. |
+|---|---|
+| 🧩 **[App Cloning](https://github.com/bmacbuilds/app-cloning-skill)** | Turn a sketch of an idea, a screenshot or a link into a working app. |
+| 🎬 **[Reel Editor](https://github.com/bmacbuilds/reel-editor-skill)** | Cut pauses and retakes from a talking-head video and add captions. |
+| 📈 **[Trader](https://github.com/bmacbuilds/trader-skill)** | Research stocks, analyze company filings and backtest trading strategies against historical prices. |
+| 📸 **[Instagram](https://github.com/bmacbuilds/instagram-skill)** | Plan a week of content and draft Reels, captions and Stories. |
+| ▶️ **[YouTube](https://github.com/bmacbuilds/youtube-skill)** | Write a script, plan the thumbnail and find moments worth turning into Shorts. |
+| 💼 **[LinkedIn](https://github.com/bmacbuilds/linkedin-skill)** | Turn a lesson from your work into a post or carousel in your own voice. |
 
-### Share What You Know
+## Skills for Running a Business
 
 | Skill | What you can do |
-| --- | --- |
-| [LinkedIn](https://github.com/bmacbuilds/linkedin-skill) | Turn a lesson from your work into a post or carousel in your own voice. |
-| [Instagram](https://github.com/bmacbuilds/instagram-skill) | Plan a week of content and draft Reels, captions and Stories. |
-| [YouTube](https://github.com/bmacbuilds/youtube-skill) | Write a script, plan the thumbnail and find moments worth turning into Shorts. |
-| [Reel Editor](https://github.com/bmacbuilds/reel-editor-skill) | Cut pauses and retakes from a talking-head video and add captions. |
+|---|---|
+| 🛠️ **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent in Claude and test it on a real task from your business. |
+| 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Test an idea with simulated buyers, compare competitors and work out your pricing. |
+| 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Find prospects, draft a first email and follow up with a proposal. |
+| 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Build a financial model, prepare your pitch deck and find investors who fit your startup. |
+| 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Review cash, bills and overdue invoices in a Monday morning brief. |
+| 📣 **[Launcher](https://github.com/bmacbuilds/launcher-skill)** | Plan a Product Hunt launch, find makers to connect with and write your launch page. |
 
-### Research the Markets
+## Learn With Me
 
-[Trader](https://github.com/bmacbuilds/trader-skill) helps you read company filings and test trading ideas against historical prices in Claude. It supports research and paper trading only.
+[Run Your Business From a Beach Chair](https://brian-macdonald.com/beachchair)
+
+My free series on building AI teams, automating everyday work and running a business from anywhere.
 
 ## Let's Build Something
 
@@ -57,4 +60,10 @@ Found a bug? Open an issue. Have an improvement? Submit a pull request. Have an 
 
 I'm always looking for interesting problems to solve.
 
+## Connect
+
 [AI BIO](https://aibio.site/brianmacdonald) · [Website](https://brian-macdonald.com) · [Instagram](https://www.instagram.com/BmacBuilds) · [Ownbox](https://ownbox.io)
+
+---
+
+**Dream it. Run it. Own it.**
