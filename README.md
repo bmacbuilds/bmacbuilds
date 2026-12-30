@@ -1,26 +1,30 @@
-# I build AI tools and share them for free.
+# I build powerful AI tools. Then give them away for free.
 
-I'm Brian MacDonald, founder of [AI BIO](https://aibio.site). I love helping people build things they thought they'd need a whole team to pull off.
+I'm Brian MacDonald, a builder, entrepreneur and founder of [AI BIO](https://aibio.site).
 
-If you're starting a business, building your first app or trying to get your work in front of the right people, I made these tools for you.
+I love building things. I especially love building things that help other people build things.
 
-## Why I built AI BIO
+I believe one person with the right tools can accomplish what used to take an entire team. That's what I'm exploring here.
 
-Imagine someone asks ChatGPT a question you'd love to get from a potential client.
+I build AI skills, agents, applications and automations, and share what I learn along the way.
 
-> I'm a first-time founder. Who can help me prepare for my first investor meeting?
+Use them. Fork them. Improve them. Build something better.
 
-You might be exactly the person they need. But what would ChatGPT find about you? A job title and a few links? Or a clear explanation of how you help founders, an example of your work and a way to book a call?
+## Free AI Skills Library
 
-I built **AI BIO** so you can put those answers in one place, in your own words, on a page people can share and AI assistants can read and cite.
+A growing collection of AI skills I've built to help you create, launch and grow whatever you're working on.
 
-**[Claim your name for free](https://aibio.site)** · [See my AI BIO](https://aibio.site/brianmacdonald)
+### ⭐ [AI BIO](https://github.com/bmacbuilds/aibio-skill)
 
-## Free AI skills
+My latest project. An AI-readable website and knowledge base for your personal or company brand.
 
-Pick something you want to get done. Each link takes you to the skill, the AI tools it works with and instructions for getting started.
+The AI BIO skill lets you create and manage your website through natural conversation with your AI.
 
-### Build and run a business
+Once installed, simply type `/aibio`.
+
+[View the skill on GitHub](https://github.com/bmacbuilds/aibio-skill) · [Explore AI BIO](https://aibio.site) · [See mine](https://aibio.site/brianmacdonald)
+
+### Build and Run a Business
 
 | Skill | What you can do |
 | --- | --- |
@@ -32,7 +36,7 @@ Pick something you want to get done. Each link takes you to the skill, the AI to
 | [Funder](https://github.com/bmacbuilds/funder-skill) | Build a financial model, prepare your pitch deck and find investors who fit your startup. |
 | [Owner](https://github.com/bmacbuilds/owner-skill) | Review cash, bills and overdue invoices in a Monday morning brief. |
 
-### Share what you know
+### Share What You Know
 
 | Skill | What you can do |
 | --- | --- |
@@ -41,14 +45,16 @@ Pick something you want to get done. Each link takes you to the skill, the AI to
 | [YouTube](https://github.com/bmacbuilds/youtube-skill) | Write a script, plan the thumbnail and find moments worth turning into Shorts. |
 | [Reel Editor](https://github.com/bmacbuilds/reel-editor-skill) | Cut pauses and retakes from a talking-head video and add captions. |
 
-### Research the markets
+### Research the Markets
 
 [Trader](https://github.com/bmacbuilds/trader-skill) helps you read company filings and test trading ideas against historical prices in Claude. It supports research and paper trading only.
 
-## What are you building?
+## Let's Build Something
 
-If you try one of these skills, I'd love to hear what you made. If you get stuck, [send me a message on Instagram](https://www.instagram.com/BmacBuilds) and tell me where. That's how I figure out what to build next.
+If something I've built helps you, I'd love to see what you create with it.
 
-[My website](https://brian-macdonald.com) · [Run Your Business From a Beach Chair](https://brian-macdonald.com/beachchair) · [Ownbox](https://ownbox.io)
+Found a bug? Open an issue. Have an improvement? Submit a pull request. Have an idea for a skill that should exist? Let me know.
 
-**Dream it. Run it. Own it.**
+I'm always looking for interesting problems to solve.
+
+[AI BIO](https://aibio.site/brianmacdonald) · [Website](https://brian-macdonald.com) · [Instagram](https://www.instagram.com/BmacBuilds) · [Ownbox](https://ownbox.io)
